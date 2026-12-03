@@ -30,3 +30,5 @@ Further [documentation on GitHub](https://github.com/google/draco/tree/master/ja
 ## License
 
 [Apache License 2.0](https://github.com/google/draco/blob/master/LICENSE)
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
