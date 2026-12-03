@@ -12,4 +12,6 @@ const cz=+new URLSearchParams(location.search).get('z')||5,cy=+new URLSearchPara
 camera.position.set(0,cy,cz);camera.lookAt(0,cy-.2,0);flash.position.set(1,2.5,4);flash.target.position.set(0,1,0);flash.intensity=40;hemi.intensity=1;pool[0].position.set(-2,3,2);pool[0].intensity=20;
 for(const a of A)a.update(+new URLSearchParams(location.search).get('t')||.6);
 let t=0;function loop(){requestAnimationFrame(loop);render()}loop();window.ready=1;
-</script></body></html>
+</script>
+<style>#stage{bottom:54px}#g{max-width:100%;max-height:100%;object-fit:contain}a[href*="aliens-modern"]{bottom:60px!important}body>[data-support-footer]{position:fixed!important;bottom:0;left:0;height:54px;background:#000;touch-action:manipulation}</style><div data-support-footer role="contentinfo" aria-label="Support development" style="box-sizing:border-box;display:block;position:static;clear:both;flex:none;grid-column:1/-1;width:100%;padding:12px;text-align:center"><a href="https://buymeacoffee.com/dhooksterm" target="_blank" rel="noopener noreferrer" style="display:inline-block;color:#533b10;background:#fff2c7;border-radius:5px;padding:6px 12px;font:600 13px/1.4 system-ui,sans-serif;text-decoration:underline;pointer-events:auto">Buy me a coffee</a></div>
+</body></html>
