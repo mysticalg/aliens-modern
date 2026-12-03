@@ -32,3 +32,5 @@ Further [documentation on GitHub](https://github.com/google/draco/tree/master/ja
 [Apache License 2.0](https://github.com/google/draco/blob/master/LICENSE)
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
